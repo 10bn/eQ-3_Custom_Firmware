@@ -1,0 +1,31 @@
+# Local measurements, device data and credentials
+/private/
+/captures/
+/local/
+.env
+.env.*
+*.key
+*.pem
+*.pcap
+*.pcapng
+cc-rt-ble-check*.txt
+*.vcd
+*.sal
+*.sr
+
+# Firmware images and build output
+/build/
+/out/
+*.bin
+*.enc
+*.hex
+*.ihx
+*.elf
+*.o
+*.rel
+*.map
+
+# Local development
+.DS_Store
+__pycache__/
+.venv/
